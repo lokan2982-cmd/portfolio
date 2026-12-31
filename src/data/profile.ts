@@ -45,7 +45,7 @@ export const profile: ProfileData = {
   experienceYears: '19+',
   industries: 'Automotive & Semiconductor Manufacturing',
   linkedinUrl: 'https://www.linkedin.com/in/natarajan-lokesh-2763b653',
-  githubUrl: '',
+  githubUrl: 'https://github.com/lokan2982-cmd',
   resumePath: '/documents/N-Lokesh-Resume.pdf',
   profileImage: '/images/profile/lokesh-profile.webp?v=3',
   aboutImage: '/images/profile/lokesh-about.webp',
