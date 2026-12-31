@@ -16,7 +16,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <BrowserRouter basename="/portfolio">
         <div className="relative min-h-screen text-navy-900 dark:text-slate-100">
           {/* Unified First-Page Constellation Background Across ALL Pages & Sections */}
           <ParticleNetworkBackground theme={theme} />

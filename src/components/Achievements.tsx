@@ -112,13 +112,13 @@ function CircularGauge({
 
 const dashboardShowcases = [
   {
-    src: '/images/achievements/ppc-dashboard-showcase.webp',
+    src: '/portfolio/images/achievements/ppc-dashboard-showcase.webp',
     title: 'Executive PPC & OEE Command Display',
     subtitle: 'Illustrative dark-mode KPI governance concept — Plan vs. Actual, OEE & line flow.',
     tag: 'Production Control',
   },
   {
-    src: '/images/achievements/supply-chain-analytics.webp',
+    src: '/portfolio/images/achievements/supply-chain-analytics.webp',
     title: 'Supply Chain & Industry 4.0 Analytics',
     subtitle: 'Illustrative Kanban inventory flow, telemetry waveforms & dispatch network view.',
     tag: 'Smart Analytics',

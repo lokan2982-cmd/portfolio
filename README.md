@@ -1,90 +1,397 @@
-# N. Lokesh — Executive Portfolio Website
+<div align="center">
 
-A production-ready, responsive executive portfolio website for **N. Lokesh** (`Natarajan Lokesh`), Senior Production Planning & Control (PPC) & Manufacturing Leader with 19+ years of experience across automotive and semiconductor manufacturing.
+# N. LOKESH
+### Executive Portfolio | Manufacturing & PPC Leadership
 
-## Tech Stack
+**19+ Years of Industrial Experience | Operational Excellence | Digital Transformation**
 
-- **React 18** + **TypeScript** + **Vite 6**
-- **Tailwind CSS 3** (Dark & Light theme via CSS variables & `dark` class strategy)
-- **Framer Motion** (subtle scroll reveals, transitions, `prefers-reduced-motion` support)
-- **Recharts** (strictly verified before/after OEE chart & documented impact bar chart)
-- **Lucide React** icons
-- **React Hook Form** + **Zod** validation
-- **React Router DOM** (dedicated project & case study detail pages)
-- **WebP** optimized local image assets
+A modern executive portfolio showcasing professional experience,
+manufacturing leadership, technical expertise and career achievements
+across the automotive and semiconductor industries.
 
-## Project Structure
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+[Live Portfolio](YOUR_LIVE_WEBSITE_URL) •
+[Download Resume](./public/documents/N-Lokesh-Resume.pdf) •
+[Contact](mailto:lokesh2982@yahoo.co.in)
+
+</div>
+
+---
+
+## Executive Overview
+
+Natarajan Lokesh is a Senior Production Planning & Control
+(PPC) and Manufacturing Leader with over 19 years of
+professional experience across automotive and semiconductor
+manufacturing environments.
+
+This portfolio is designed to present his professional
+journey, leadership capabilities, technical competencies,
+career achievements and manufacturing transformation
+initiatives through a modern digital experience.
+
+## Core Professional Focus
+
+- Production Planning & Control (PPC)
+- Manufacturing Operations Management
+- Operational Excellence
+- Overall Equipment Effectiveness (OEE)
+- Continuous Process Improvement
+- Industrial Automation
+- Manufacturing Digital Transformation
+- AI & Machine Learning Applications
+- Industry 4.0 Technologies
+- Data-Driven Decision Making
+
+---
+
+## Portfolio Highlights
+
+| Feature | Description |
+|---|---|
+| Executive Profile | Professional introduction and career overview |
+| Career Timeline | Structured professional experience |
+| Core Competencies | Manufacturing and technical expertise |
+| Performance Analytics | Documented KPI and OEE visualizations |
+| Project Showcase | AI/ML and manufacturing initiatives |
+| Case Studies | Dedicated manufacturing transformation pages |
+| Certifications | Professional credentials and qualifications |
+| Education | Academic and professional development |
+| Professional Gallery | Authorized industrial and professional photographs |
+| Resume Download | Downloadable professional resume |
+| Contact System | Validated professional enquiry form |
+| Theme Management | Dark and light mode support |
+
+---
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React 18 | Component-based frontend architecture |
+| TypeScript | Type-safe application development |
+| Vite 6 | Development and production build tooling |
+| Tailwind CSS 3 | Responsive styling and theme management |
+| Framer Motion | Smooth animations and scroll transitions |
+| Recharts | Professional data visualizations |
+| Lucide React | Modern icon system |
+| React Router DOM | Client-side navigation |
+| React Hook Form | Efficient form management |
+| Zod | Schema-based input validation |
+| WebP | Optimized local image assets |
+| Vercel | Production hosting and deployment |
+
+---
+
+## Project Architecture
 
 ```text
-public/
-  images/
-    profile/        # lokesh-profile.webp (real uploaded portrait), lokesh-about.webp
-    hero/           # automotive-manufacturing.webp
-    expertise/      # 6 competency visuals
-    experience/     # 5 company facility visuals
-    projects/       # predictive-maintenance.webp, manufacturing-quality.webp
-    achievements/   # industrial-automation.webp, manufacturing-leadership.webp
-    certifications/ # Place verified certificate scans here
-    gallery/        # Place additional authorized photos here
-  documents/
-    N-Lokesh-Resume.pdf
-  favicon.svg
-  robots.txt
-  sitemap.xml
-src/
-  components/       # All 17+ modular portfolio sections & UI components
-  pages/            # Home, ProjectDetails, CaseStudyDetails, NotFound
-  data/             # Centralized factual data files (single source of truth)
-  hooks/            # useTheme, useActiveSection
-  App.tsx
-  main.tsx
-  index.css
+n-lokesh-executive-portfolio/
+│
+├── public/
+│   ├── images/
+│   │   ├── profile/
+│   │   ├── hero/
+│   │   ├── expertise/
+│   │   ├── experience/
+│   │   ├── projects/
+│   │   ├── achievements/
+│   │   ├── certifications/
+│   │   └── gallery/
+│   │
+│   ├── documents/
+│   │   └── N-Lokesh-Resume.pdf
+│   ├── favicon.svg
+│   ├── robots.txt
+│   └── sitemap.xml
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── data/
+│   │   ├── profile.ts
+│   │   ├── experience.ts
+│   │   ├── skills.ts
+│   │   ├── achievements.ts
+│   │   ├── projects.ts
+│   │   ├── certifications.ts
+│   │   ├── education.ts
+│   │   └── gallery.ts
+│   ├── hooks/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── tailwind.config.js
+├── tsconfig.json
+├── vite.config.ts
+├── vercel.json
+└── README.md
 ```
 
-## Local Development
+---
+
+## User Experience & Design
+
+The portfolio follows a premium executive design approach,
+combining professional typography, industrial imagery,
+accessible interfaces and responsive layouts.
+
+- Mobile-first responsive architecture
+- Professional dark and light themes
+- Smooth page transitions
+- Reduced-motion accessibility support
+- Interactive career timeline
+- Optimized WebP image assets
+- Modular and reusable components
+- Dedicated project detail pages
+- Dedicated case study pages
+- SEO-oriented page structure
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+Ensure the following tools are installed:
+
+- Node.js 22 LTS or compatible supported version
+- npm
+- Git
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/n-lokesh-executive-portfolio.git
+```
+
+### Navigate to the Project
+
+```bash
+cd n-lokesh-executive-portfolio
+```
+
+### Install Dependencies
 
 ```bash
 npm install
+```
+
+### Start Development Server
+
+```bash
 npm run dev
 ```
 
+Open the local URL displayed in the terminal.
+
+---
+
 ## Production Build
+
+Generate an optimized production build:
 
 ```bash
 npm run build
+```
+
+Preview the production build:
+
+```bash
 npm run preview
 ```
 
-## Updating Professional Information
+Production files are generated inside the `dist/` directory.
 
-All resume data is centralized inside `src/data/`:
+---
 
-- `src/data/profile.ts` — Name, contact info, LinkedIn/GitHub URLs, hero copy, mission, focus areas.
-- `src/data/experience.ts` — Career timeline, responsibilities, achievements, dates.
-- `src/data/skills.ts` — Core competencies and categorized technical skills.
-- `src/data/achievements.ts` — Verified KPI counters, OEE before/after data, impact metrics.
-- `src/data/projects.ts` — AI/ML project details and Manufacturing Transformation case studies.
-- `src/data/certifications.ts` — Certifications, verification notes, and optional `certificateFile` paths.
-- `src/data/education.ts` — Academic qualifications and ongoing professional development.
-- `src/data/gallery.ts` — Gallery items and category filtering.
+## Environment Variables
 
-## Replacing Photographs & Certificates
+Create a `.env` file using `.env.example` as a reference.
 
-1. **Profile Portrait**: Replace `public/images/profile/lokesh-profile.webp` with an updated portrait (4:5 portrait framing recommended).
-2. **Resume PDF**: Replace `public/documents/N-Lokesh-Resume.pdf` with the latest resume file keeping the same filename.
-3. **Certificates**: Upload verified scans to `public/images/certifications/` and set `certificateFile: '/images/certifications/<file>.webp'` on the corresponding entry in `src/data/certifications.ts`.
-4. **GitHub URL**: Add the verified URL to `githubUrl` in `src/data/profile.ts` to activate GitHub links across the Hero, Contact, and Footer.
+```env
+VITE_SITE_URL=https://your-portfolio-domain.com
+VITE_CONTACT_ENDPOINT=https://formspree.io/f/YOUR_FORM_ID
+```
 
-## Enabling the Contact Form Endpoint
+| Variable | Description |
+|---|---|
+| VITE_SITE_URL | Production website URL |
+| VITE_CONTACT_ENDPOINT | Contact form submission endpoint |
 
-Copy `.env.example` to `.env` and set `VITE_CONTACT_ENDPOINT` to a Formspree URL or serverless POST endpoint accepting JSON `{ name, email, company, phone, subject, message }`.
+Never store passwords, private API keys or confidential
+credentials inside VITE-prefixed environment variables,
+as these values are exposed to the client.
 
-If `VITE_CONTACT_ENDPOINT` is not configured, the form clearly discloses that automatic delivery is disabled and offers a pre-filled `mailto:` draft to `lokesh2982@yahoo.co.in` — preventing any misleading success message.
+---
 
-## Deploying to Vercel
+## Contact Form Configuration
 
-1. Push this repository to GitHub/GitLab/Bitbucket.
-2. Import the project in [Vercel](https://vercel.com).
-3. Framework Preset: **Vite** (`npm run build`, output directory `dist`).
-4. Optional: add `VITE_CONTACT_ENDPOINT` and `VITE_SITE_URL` under Environment Variables.
-5. `vercel.json` is already configured for SPA routing and immutable image caching.
+The contact form supports:
+
+- Full Name
+- Email Address
+- Company Name
+- Phone Number
+- Subject
+- Message
+
+Form inputs are validated using React Hook Form and Zod.
+
+When a contact endpoint is not configured, the application
+provides a pre-filled email draft instead of displaying a
+misleading submission success message.
+
+---
+
+## Deployment
+
+### Deploy with Vercel
+
+1. Push the project to GitHub.
+2. Sign in to Vercel.
+3. Import the GitHub repository.
+4. Select Vite as the framework preset.
+5. Configure the environment variables.
+6. Deploy the application.
+
+### Deployment Configuration
+
+| Setting | Value |
+|---|---|
+| Framework | Vite |
+| Install Command | npm install |
+| Build Command | npm run build |
+| Output Directory | dist |
+
+The included `vercel.json` configuration supports
+client-side routing and optimized image caching.
+
+---
+
+## Content Management
+
+Professional information is maintained through centralized
+TypeScript data files inside `src/data/`.
+
+This architecture enables easy updates without modifying
+the core UI components.
+
+### Updating the Resume
+
+Replace the following file:
+
+```text
+public/documents/N-Lokesh-Resume.pdf
+```
+
+### Updating the Profile Photograph
+
+Replace:
+
+```text
+public/images/profile/lokesh-profile.webp
+```
+
+### Updating Certifications
+
+Add authorized certificate images to:
+
+```text
+public/images/certifications/
+```
+
+Update the corresponding certification entries in:
+
+```text
+src/data/certifications.ts
+```
+
+---
+
+## Data Integrity & Professional Ethics
+
+This portfolio is intended to maintain professional
+accuracy and transparency.
+
+- Performance metrics must be supported by verified records.
+- Employment information must reflect documented experience.
+- Certifications must be authentic and verifiable.
+- Confidential manufacturing information must not be published.
+- Photographs must be authorized or appropriately licensed.
+- Illustrative visuals must not be represented as actual
+  employer facilities.
+- No fabricated achievements or professional credentials.
+
+---
+
+## SEO & Accessibility
+
+The website is designed to support:
+
+- Semantic HTML
+- Responsive viewport configuration
+- Search engine metadata
+- XML sitemap
+- Robots.txt configuration
+- Descriptive image alternative text
+- Keyboard-friendly navigation
+- Reduced-motion preferences
+- Professional social sharing metadata
+
+---
+
+## Future Enhancements
+
+- Advanced manufacturing analytics dashboard
+- Additional verified case studies
+- Professional articles and industry insights
+- Expanded certification verification
+- Multilingual portfolio support
+- Enhanced performance monitoring
+
+---
+
+## Professional Contact
+
+**Natarajan Lokesh**
+
+Senior Production Planning & Control (PPC)
+& Manufacturing Leader
+
+**Email:** [lokesh2982@yahoo.co.in](mailto:lokesh2982@yahoo.co.in)
+
+**LinkedIn:** [Professional Profile](YOUR_LINKEDIN_URL)
+
+---
+
+## Copyright & Usage
+
+Copyright © 2027 N. Lokesh.
+
+All rights reserved.
+
+Professional information, personal photographs, resume
+documents and certification records may not be reproduced
+or redistributed without appropriate permission.
+
+---
+
+<div align="center">
+
+### Engineering Excellence. Manufacturing Leadership. Digital Innovation.
+
+**Designed for Professional Impact. Built for the Future.**
+
+Developed by Zentavix Private Limited
+
+</div>

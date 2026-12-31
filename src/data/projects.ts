@@ -23,7 +23,7 @@ export const aiProjects: AIProject[] = [
     title: 'Predictive Maintenance Using Machine Learning',
     shortTitle: 'Predictive Maintenance (ML)',
     category: 'Industrial AI & Reliability',
-    image: '/images/projects/predictive-maintenance.webp',
+    image: '/portfolio/images/projects/predictive-maintenance.webp',
     imageAlt: 'Illustrative close-up of industrial robotic actuator and spindle with sensor diagnostics aesthetic',
     summary:
       'Analyzed machine operating data to identify potential equipment failures and developed a machine learning model to predict maintenance requirements.',
@@ -46,7 +46,7 @@ export const aiProjects: AIProject[] = [
     title: 'Manufacturing Quality Prediction',
     shortTitle: 'Quality Prediction (ML)',
     category: 'Manufacturing Quality Analytics',
-    image: '/images/projects/manufacturing-quality.webp',
+    image: '/portfolio/images/projects/manufacturing-quality.webp',
     imageAlt: 'Illustrative automated optical quality inspection station scanning automotive components',
     summary:
       'Analyzed production data to identify quality-related patterns and developed a machine learning model to predict product defects and key quality drivers.',
@@ -90,7 +90,7 @@ export const caseStudies: CaseStudy[] = [
     organization: 'Renault Group',
     period: '2024 – Present',
     category: 'Internal Logistics Automation',
-    image: '/images/achievements/industrial-automation.webp',
+    image: '/portfolio/images/achievements/industrial-automation.webp',
     imageAlt: 'Illustrative Automated Guided Vehicle transporting automotive bumper assembly kits',
     overview:
       'Transformed internal material flow and kitting operations in bumper assembly through Lean principles and Automated Guided Vehicle (AGV) deployment.',
@@ -116,7 +116,7 @@ export const caseStudies: CaseStudy[] = [
     organization: 'Texon Semiconductor Technologies – Vietnam',
     period: '2023 – 2024',
     category: 'International Greenfield Setup',
-    image: '/images/experience/texon-semiconductor.webp',
+    image: '/portfolio/images/experience/texon-semiconductor.webp',
     imageAlt: 'Illustrative semiconductor manufacturing cleanroom environment',
     overview:
       'Contributed to establishing an international greenfield semiconductor manufacturing facility from prototype development through mass production, supporting global clients including Arista Networks and Lam Research.',
@@ -144,7 +144,7 @@ export const caseStudies: CaseStudy[] = [
     organization: 'Renault Nissan Automotive India Pvt. Ltd.',
     period: '2009 – 2023',
     category: 'Lean, TPM & SMED',
-    image: '/images/experience/renault-nissan.webp',
+    image: '/portfolio/images/experience/renault-nissan.webp',
     imageAlt: 'Illustrative high-volume automotive stamping press shop',
     overview:
       'Drove sustained shop-floor transformation across high-volume automotive stamping and press shop operations spanning 80T to 5400T presses, robotic lines, and tandem lines.',
@@ -170,7 +170,7 @@ export const caseStudies: CaseStudy[] = [
     organization: 'Renault Nissan Automotive India Pvt. Ltd.',
     period: '2009 – 2023',
     category: 'Workforce Innovation & Inclusion',
-    image: '/images/achievements/manufacturing-leadership.webp',
+    image: '/portfolio/images/achievements/manufacturing-leadership.webp',
     imageAlt: 'Illustrative modern executive operations room overlooking manufacturing floor',
     overview:
       'Conceptualized and implemented the Press Ladies Line initiative in high-volume automotive stamping operations, paired with structured workforce development and multi-skilling.',
