@@ -14,8 +14,8 @@
     />
     <meta name="author" content="N. Lokesh" />
     <meta name="robots" content="index, follow" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="canonical" href="https://nlokesh-portfolio.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="/portfolio/favicon.svg" />
+    <link rel="canonical" href="https://lokan2982-cmd.github.io/portfolio/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile" />
@@ -24,8 +24,8 @@
       property="og:description"
       content="Executive portfolio of N. Lokesh — 19+ years leading automotive and semiconductor manufacturing, PPC, supply chain excellence, Industry 4.0 and AI analytics."
     />
-    <meta property="og:image" content="https://nlokesh-portfolio.vercel.app/images/hero/automotive-manufacturing.webp" />
-    <meta property="og:url" content="https://nlokesh-portfolio.vercel.app/" />
+    <meta property="og:image" content="https://lokan2982-cmd.github.io/portfolio/images/hero/automotive-manufacturing.webp" />
+    <meta property="og:url" content="https://lokan2982-cmd.github.io/portfolio/" />
     <meta property="profile:first_name" content="Natarajan" />
     <meta property="profile:last_name" content="Lokesh" />
 
@@ -36,7 +36,7 @@
       name="twitter:description"
       content="19+ years across automotive and semiconductor manufacturing, PPC, operational excellence, Industry 4.0 and emerging AI capabilities."
     />
-    <meta name="twitter:image" content="https://nlokesh-portfolio.vercel.app/images/hero/automotive-manufacturing.webp" />
+    <meta name="twitter:image" content="https://lokan2982-cmd.github.io/portfolio/images/hero/automotive-manufacturing.webp" />
 
     <!-- Google Fonts: Plus Jakarta Sans, Inter, Manrope -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -90,6 +90,15 @@
             document.documentElement.classList.add('dark');
           }
         } catch (e) {}
+      })();
+    </script>
+    <script>
+      (function () {
+        var redirect = window.location.search.match(/^\/?\?\/(.*)$/);
+        if (redirect) {
+          var path = '/' + redirect[1].replace(/~and~/g, '&');
+          window.history.replaceState(null, '', '/portfolio' + path);
+        }
       })();
     </script>
   </head>

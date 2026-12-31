@@ -35,7 +35,7 @@ export const professionalDevelopment = {
   institution: 'TECH SPARK ACADEMY',
   duration: '2026 – Present',
   status: 'Currently Pursuing',
-  image: '/images/expertise/artificial-intelligence.webp',
+  image: '/portfolio/images/expertise/artificial-intelligence.webp',
   imageAlt: 'Illustrative industrial AI and analytics workstation',
   description:
     'Expanding professional capabilities in Artificial Intelligence and Machine Learning to complement extensive manufacturing and production planning experience.',

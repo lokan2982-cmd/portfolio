@@ -26,7 +26,7 @@ export const certifications: CertificationItem[] = [
     issueDate: '25 Jul 2026 – 01 Nov 2026',
     credentialId: 'Certificate ID: 204020785',
     status: 'verified',
-    certificateFile: '/images/certifications/iit-patna-agentic-ai.webp',
+    certificateFile: '/portfolio/images/certifications/iit-patna-agentic-ai.webp',
     category: 'Artificial Intelligence',
   },
   {
@@ -37,7 +37,7 @@ export const certifications: CertificationItem[] = [
     issueDate: 'June 20, 2026',
     credentialId: 'C-2026-59568 | CPD Licence: 69996 (40 Hours)',
     status: 'verified',
-    certificateFile: '/images/certifications/digital-supply-chain-strategist.webp',
+    certificateFile: '/portfolio/images/certifications/digital-supply-chain-strategist.webp',
     category: 'Supply Chain',
   },
   {
@@ -47,7 +47,7 @@ export const certifications: CertificationItem[] = [
     year: '2026',
     issueDate: '2026',
     status: 'verified',
-    certificateFile: '/images/certifications/cscl-ifpsm.webp',
+    certificateFile: '/portfolio/images/certifications/cscl-ifpsm.webp',
     category: 'Supply Chain',
   },
   {
@@ -58,7 +58,7 @@ export const certifications: CertificationItem[] = [
     issueDate: 'April 11, 2026',
     credentialId: 'C-2026-56762 | CPD Licence: 53987',
     status: 'verified',
-    certificateFile: '/images/certifications/cscl-imc.webp',
+    certificateFile: '/portfolio/images/certifications/cscl-imc.webp',
     category: 'Supply Chain',
   },
   {
@@ -69,7 +69,7 @@ export const certifications: CertificationItem[] = [
     issueDate: 'March 21, 2026',
     credentialId: 'C-2026-56080 | CPD Licence: A038236 (30 Hours)',
     status: 'verified',
-    certificateFile: '/images/certifications/iso-9001-lead-auditor.webp',
+    certificateFile: '/portfolio/images/certifications/iso-9001-lead-auditor.webp',
     category: 'Quality Management',
   },
   {
@@ -80,7 +80,7 @@ export const certifications: CertificationItem[] = [
     issueDate: 'March 20, 2026',
     credentialId: 'C-2026-56079 | CPD Licence: 52667',
     status: 'verified',
-    certificateFile: '/images/certifications/cscs-imc.webp',
+    certificateFile: '/portfolio/images/certifications/cscs-imc.webp',
     category: 'Supply Chain',
   },
   {
@@ -93,7 +93,7 @@ export const certifications: CertificationItem[] = [
     status: 'verified',
     verificationNote:
       'Completion certificate issued by Simplilearn (PMI ATP) for completing the "PMP with Exam" training program ("Test passed"). Does not represent a PMI-issued PMP license.',
-    certificateFile: '/images/certifications/pmp-simplilearn.webp',
+    certificateFile: '/portfolio/images/certifications/pmp-simplilearn.webp',
     category: 'Project Management',
   },
   {
@@ -103,7 +103,7 @@ export const certifications: CertificationItem[] = [
     year: '2024',
     issueDate: 'October 7, 2024',
     status: 'verified',
-    certificateFile: '/images/certifications/sap-s4hana-pp.webp',
+    certificateFile: '/portfolio/images/certifications/sap-s4hana-pp.webp',
     category: 'Enterprise Systems',
   },
   {
@@ -114,7 +114,7 @@ export const certifications: CertificationItem[] = [
     issueDate: 'August 22, 2024',
     credentialId: '1259-IND-4991',
     status: 'verified',
-    certificateFile: '/images/certifications/sap-pp-kodak.webp',
+    certificateFile: '/portfolio/images/certifications/sap-pp-kodak.webp',
     category: 'Enterprise Systems',
   },
   {
@@ -124,7 +124,7 @@ export const certifications: CertificationItem[] = [
     year: '2024',
     issueDate: 'August 16, 2024',
     status: 'verified',
-    certificateFile: '/images/certifications/iks-kanban-manufactus.webp',
+    certificateFile: '/portfolio/images/certifications/iks-kanban-manufactus.webp',
     category: 'Lean & Kanban',
   },
   {
@@ -135,7 +135,7 @@ export const certifications: CertificationItem[] = [
     issueDate: 'October 16, 2022',
     credentialId: '9766/IND/1572',
     status: 'verified',
-    certificateFile: '/images/certifications/sap-pp-henry-harvin.webp',
+    certificateFile: '/portfolio/images/certifications/sap-pp-henry-harvin.webp',
     category: 'Enterprise Systems',
   },
 ];

@@ -26,7 +26,7 @@ export const experiences: ExperienceItem[] = [
     period: 'Nov 2024 – Present',
     location: 'Chennai, India',
     industryTag: 'Automotive Manufacturing',
-    image: '/images/experience/renault.webp',
+    image: '/portfolio/images/experience/renault.webp',
     imageAlt: 'Illustrative automotive injection moulding and robotic bumper assembly production cell',
     summary:
       'Leading high-volume injection moulding and bumper assembly operations, driving Futuready Manufacturing Transformation, AGV internal logistics deployment, and GenbaKanri daily governance.',
@@ -69,7 +69,7 @@ export const experiences: ExperienceItem[] = [
     location: 'Hanoi, Vietnam',
     isInternational: true,
     industryTag: 'Semiconductor Manufacturing',
-    image: '/images/experience/texon-semiconductor.webp',
+    image: '/portfolio/images/experience/texon-semiconductor.webp',
     imageAlt: 'Illustrative ultra-clean semiconductor manufacturing cleanroom facility',
     summary:
       'International assignment in Vietnam directing end-to-end production control, greenfield plant ramp-up, and 12+ NPI launches with zero major quality escapes for global clients including Arista Networks and Lam Research.',
@@ -111,7 +111,7 @@ export const experiences: ExperienceItem[] = [
     period: 'Aug 2009 – Aug 2023',
     location: 'Chennai, Tamil Nadu, India',
     industryTag: 'Automotive Stamping & Press Shop',
-    image: '/images/experience/renault-nissan.webp',
+    image: '/portfolio/images/experience/renault-nissan.webp',
     imageAlt: 'Illustrative heavy-tonnage automotive stamping press shop with robotic transfer arms',
     summary:
       '14-year tenure driving high-volume stamping operations (80T to 5400T Rotem & IHI XL presses, 800T coil lines), Kanban/JIT PPC systems, Lean/TPM/SMED transformation, and the globally recognized Press Ladies Line.',
@@ -151,7 +151,7 @@ export const experiences: ExperienceItem[] = [
     period: '2007 – 2009',
     location: 'Chennai, India',
     industryTag: 'Press Shop & Metal Stamping',
-    image: '/images/experience/caparo.webp',
+    image: '/portfolio/images/experience/caparo.webp',
     imageAlt: 'Illustrative sheet metal stamping press line with steel coil feeders',
     summary:
       'Supervised daily press shop production execution, safety governance, greenfield press line commissioning, and new product development trials.',
@@ -180,7 +180,7 @@ export const experiences: ExperienceItem[] = [
     period: 'Jul 2001 – 2002',
     location: 'Chennai, Tamil Nadu, India',
     industryTag: 'Commercial Vehicles & Chassis',
-    image: '/images/experience/ashok-leyland.webp?v=2',
+    image: '/portfolio/images/experience/ashok-leyland.webp?v=2',
     imageAlt: 'Illustrative heavy commercial vehicle truck chassis assembly line with fixtures and axles',
     summary:
       'Foundational shop-floor training in commercial vehicle chassis line production, jig setting, tooling preparation, preventive maintenance, and process monitoring.',

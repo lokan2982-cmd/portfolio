@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nlokesh-portfolio.vercel.app/sitemap.xml
+Sitemap: https://lokan2982-cmd.github.io/portfolio/sitemap.xml

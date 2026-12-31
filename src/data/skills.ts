@@ -14,7 +14,7 @@ export const competencies: CompetencyItem[] = [
     title: 'Production Planning & Control',
     shortDesc:
       'End-to-end scheduling, capacity planning, S&OP, MRP, and disciplined plan-vs-actual governance across MTS, MTO, and ETO environments.',
-    image: '/images/expertise/production-planning.webp',
+    image: '/portfolio/images/expertise/production-planning.webp',
     imageAlt: 'Illustrative industrial production control room with digital scheduling displays',
     iconKey: 'calendar',
     items: [
@@ -39,7 +39,7 @@ export const competencies: CompetencyItem[] = [
     title: 'Inventory & Material Control',
     shortDesc:
       'Precision FG and RM inventory optimization, reconciliation audits, Kanban/JIT pull execution, and proactive shortage prevention.',
-    image: '/images/expertise/inventory-management.webp',
+    image: '/portfolio/images/expertise/inventory-management.webp',
     imageAlt: 'Illustrative high-bay automated industrial warehouse with precision steel racking',
     iconKey: 'boxes',
     items: [
@@ -62,7 +62,7 @@ export const competencies: CompetencyItem[] = [
     title: 'Warehouse, Dispatch & Logistics',
     shortDesc:
       'Streamlined warehouse operations, 5S layout optimization, dispatch coordination, ASN/Auto-ASN, and safety-compliant material handling.',
-    image: '/images/expertise/warehouse-logistics.webp',
+    image: '/portfolio/images/expertise/warehouse-logistics.webp',
     imageAlt: 'Illustrative modern automotive logistics and dispatch hall with 5S markings',
     iconKey: 'truck',
     items: [
@@ -87,7 +87,7 @@ export const competencies: CompetencyItem[] = [
     title: 'Systems, Tools & Automation',
     shortDesc:
       'Integrating SAP PP, shop-floor scanners, dynamic KPI dashboards, Industry 4.0 workflows, and AGV automation for real-time visibility.',
-    image: '/images/expertise/industry-4.webp',
+    image: '/portfolio/images/expertise/industry-4.webp',
     imageAlt: 'Illustrative Industry 4.0 smart factory with articulated robotic arms and sensors',
     iconKey: 'cpu',
     items: [
@@ -111,7 +111,7 @@ export const competencies: CompetencyItem[] = [
     title: 'Operational Excellence & Leadership',
     shortDesc:
       'Lean, TPM, Six Sigma, SMED, and GenbaKanri governance paired with APQP/NPI execution and structured workforce multi-skilling.',
-    image: '/images/expertise/operational-excellence.webp',
+    image: '/portfolio/images/expertise/operational-excellence.webp',
     imageAlt: 'Illustrative spotless lean manufacturing automotive production line',
     iconKey: 'award',
     items: [
@@ -135,7 +135,7 @@ export const competencies: CompetencyItem[] = [
     title: 'Artificial Intelligence & Manufacturing Analytics',
     shortDesc:
       'Applying data analytics and machine learning to predict maintenance needs, identify quality patterns, and optimize production outcomes.',
-    image: '/images/expertise/artificial-intelligence.webp',
+    image: '/portfolio/images/expertise/artificial-intelligence.webp',
     imageAlt: 'Illustrative industrial data analytics workstation displaying sensor diagnostics',
     iconKey: 'brain',
     items: [
